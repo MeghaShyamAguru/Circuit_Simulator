@@ -18,7 +18,7 @@ This project allows users to model electrical circuits and visualize **branch cu
 
 ## Live Demo
 
-👉 https://blank-app-igpqlv707mf.streamlit.app/
+👉 https://dc-circuit-simulator.streamlit.app/
 
 ---
 
